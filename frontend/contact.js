@@ -17,7 +17,7 @@ document.getElementById('contact-form').addEventListener('submit', async functio
   if (!/\S+@\S+\.\S+/.test(data.email)) {
     document.getElementById('form-response').textContent = "Please enter a valid email address.";
     button.disabled = false;
-    button.textContent = "Send Message";
+    button.textContent = "Send message";
     return;
   }
 
@@ -28,6 +28,8 @@ document.getElementById('contact-form').addEventListener('submit', async functio
       body: JSON.stringify(data)
     });
 
+    if (!response.ok) throw new Error(`Contact API returned ${response.status}`);
+
     const result = await response.json();
     document.getElementById('form-response').textContent = result.message || "Thanks for your message!";
 
@@ -37,9 +39,9 @@ document.getElementById('contact-form').addEventListener('submit', async functio
     this.message.value = '';
   } catch (error) {
     console.error("Form submission error:", error);
-    document.getElementById('form-response').textContent = "There was an error sending your message.";
+    document.getElementById('form-response').textContent = "Your message wasn't sent. Please try again, or reach me on LinkedIn.";
   } finally {
     button.disabled = false;
-    button.textContent = "Send Message";
+    button.textContent = "Send message";
   }
 });

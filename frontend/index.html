@@ -1,22 +1,16 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Brad Herrington | Cloud Resume</title>
     <meta name="description" content="Brad Herrington – Cloud Security Engineer | IAM Specialist | CloudCrafted.dev">
-    <meta name="keywords" content="AWS, CyberArk, Cloud Resume, IAM, Cloud Security">
     <meta name="author" content="Brad Herrington">
-    <!-- Open Graph / Social Preview -->
     <meta property="og:title" content="Brad Herrington – Cloud Security Resume">
     <meta property="og:description" content="CloudCrafted.dev – AWS-powered resume, secure serverless architecture.">
-
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Brad Herrington | Cloud Resume</title>
-    <link href="style.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Structured Data (JSON-LD) for SEO -->
+    <link rel="preload" href="assets/fonts/sofia-sans-extra-condensed-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org/",
@@ -33,207 +27,120 @@
 </script>
 </head>
 
-<body>
+<body id="top">
+    <a class="skip" href="#experience">Skip to experience</a>
 
-    <header>
-        <div class="header-container">
-            <a href="#" class="logo">CloudCrafted.dev</a>
-            <nav>
-                <ul>
-                    <li><a href="#" class="active">Home</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li>
-                        <a href="brad-herrington-resume.pdf" download class="pdf-button"><i class="fas fa-file-pdf"></i>
-                            Resume PDF</a>
-                    </li>
-                </ul>
-            </nav>
+    <header class="sky">
+        <svg class="clouds" viewBox="60 0 600 460" preserveAspectRatio="xMaxYMid slice" fill="#a5dcf2" aria-hidden="true"><path d="M232 210a46 46 0 0 1 44-60 74 74 0 0 1 138-26 58 58 0 0 1 92 26 40 40 0 0 1 8 60Z"/><path d="M330 408a42 42 0 0 1 34-62 66 66 0 0 1 122-24 60 60 0 0 1 100 22 38 38 0 0 1 16 64Z"/></svg>
+        <nav class="site-nav" aria-label="Main">
+            <a class="brand" href="#top">CloudCrafted.dev</a>
+            <a href="#experience">Experience</a>
+            <a href="projects.html">Projects</a>
+            <a href="#credentials">Credentials</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="hero">
+            <div>
+                <h1>Brad Herrington</h1>
+                <p class="lead">Senior CyberArk engineer. I run privileged access for the enterprise and build my own apps on AWS.</p>
+                <div class="actions">
+                    <a class="button primary" href="#contact">Send me a message</a>
+                    <a class="button second" href="brad-herrington-resume.pdf" download>Download resume</a>
+                </div>
+            </div>
+            <div class="aloft">
+                <div><h2><a href="iss-tracker/index.html">ISS Tracker</a></h2><p>The space station's live position on an interactive map</p></div>
+                <div><h2><a href="https://sleuthwork.app">Sleuthwork</a></h2><p>A daily logic puzzle game</p></div>
+                <div><h2><a href="projects.html#this-site">This site</a></h2><p>Serverless, on a private S3 origin</p></div>
+            </div>
         </div>
     </header>
 
-    <div class="container">
-        <section id="about">
-            <h1 id="name">Brad Herrington</h1>
-            <div class="subtitle">
-                <p><i class="fas fa-map-marker-alt"></i> Remote | United States</p>
-                <p><i class="fas fa-book"></i> <a href="https://cloudcrafted.dev">CloudCrafted.dev</a></p>
-                <p><i class="fab fa-github"></i> <a href="https://github.com/Get-PrivilegedLogic"
-                        target="_blank">Get-PrivilegedLogic</a></p>
-            </div>
-        </section>
-        <section id="summary">
-            <h2 class="section"><i class="fas fa-user-tie"></i> Professional Summary</h2>
-            <p>Senior CyberArk Engineer | IAM Specialist | Cloud Computing Candidate (WGU) Certified CyberArk Sentry
-                &amp; Defender professional with 15+ years of experience designing and implementing secure identity and
-                access management solutions. Proven success automating privileged-access workflows, deploying enterprise
-                CyberArk environments, and delivering cloud-native, full-stack solutions on AWS—including a serverless
-                API built with Python + Lambda and API Gateway for the ISS Tracker project. Currently completing a B.S.
-                in Cloud Computing (WGU) and expanding expertise through AWS certifications, Docker/Kubernetes labs,
-                and additional full-stack projects (Sleuthwork.app).</p>
+    <main class="ground">
+        <div class="turf"></div>
+        <svg class="headhouse" viewBox="0 0 108 96" aria-hidden="true"><path d="M12 38 54 8l42 30v58H12Z" fill="#10243a"/><path d="M30 96V52h48v44Z" fill="#ffd35c"/><path d="M54 52v44" stroke="#10243a" stroke-width="4"/></svg>
+        <div class="shaft"><a class="lift" href="#top" aria-label="Back to top"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 19V4M4 11l7-7 7 7"/></svg></a></div>
+
+        <section class="layer result clay" id="experience">
+            <div class="finding"><h2>400 to 700</h2><p>PassM cybersecurity scorecard, raised from red to green</p></div>
+            <div class="side"><h3>CyberArk</h3><p>Sentry and Defender certified</p></div>
         </section>
 
-        <section id="skills">
-            <h2 class="section"><i class="fas fa-tools"></i> Technical Skills</h2>
-            <div class="experience-card">
-                <p><strong><i class="fas fa-shield-alt"></i> CyberArk &amp; PAM:</strong> Sentry &amp; Defender
-                    Certified | PAS Suite | CPM | PVWA | PSM | PACLI | REST API | Alero | Vault Admin | Safe
-                    Management | Onboarding Automation</p>
-            </div>
-            <div class="experience-card">
-                <p><strong><i class="fas fa-code"></i> Scripting &amp; Automation:</strong> PowerShell | Bash | Python
-                    (basic) | CLI Tools | Task Scheduler | Reporting Automation | Linux Shell Navigation</p>
-            </div>
-            <div class="experience-card">
-                <p><strong><i class="fas fa-cloud"></i> Cloud &amp; Infrastructure:</strong> AWS (IAM, EC2, S3,
-                    CloudWatch, Cost Explorer, Shared Responsibility Model) | Windows Server 2012–2019 | Active
-                    Directory | DNS | Group Policy | VMware | AWS GovCloud</p>
-            </div>
-            <div class="experience-card">
-                <p><strong><i class="fas fa-docker"></i> Container &amp; Orchestration:</strong> Docker (home use,
-                    Pi-Hole) | Kubernetes/EKS (lab exposure)</p>
-            </div>
-            <div class="experience-card">
-                <p><strong><i class="fas fa-laptop-code"></i> Full-Stack Development:</strong> React | TypeScript |
-                    Python</p>
-            </div>
-            <div class="experience-card">
-                <p><strong><i class="fas fa-code-branch"></i> DevOps &amp; CI/CD:</strong> GitLab Pipelines (build –
-                    S3 deploy) | Git | Jira | Confluence</p>
-            </div>
-            <div class="experience-card">
-                <p><strong><i class="fas fa-lock"></i> Security &amp; IAM:</strong> Privileged Access Management (PAM) |
-                    Identity Lifecycle | ITIL 4 Practices | Access Reviews | Firewall Segmentation | Network Protocols
-                    (TCP/IP, NAT, DNS, DHCP) | Vulnerability Scanning</p>
-            </div>
-            <div class="experience-card">
-                <p><strong><i class="fas fa-chart-line"></i> Tools &amp; Monitoring:</strong> Wireshark | tracert |
-                    nslookup | netstat | Event Viewer | CloudWatch | Cost Explorer | ITIL Ticketing Processes</p>
-            </div>
+        <section class="layer result iron">
+            <div class="finding"><h2>7,500+ safes</h2><p>Vault Admin permissions updated with one PowerShell script</p></div>
+            <div class="side"><h3>AWS GovCloud</h3><p>Led the migration feasibility study, identifying cost benefits and technical limits</p></div>
         </section>
-        <section id="experience">
-            <h2 class="section"><i class="fas fa-briefcase"></i> Professional Experience</h2>
 
-            <div class="experience-card">
-                <div class="company-name">Major Defense Contractor (2019 – Present)</div>
+        <section class="layer long deep">
+            <div class="main">
+                <h2>15+ years in identity and access management</h2>
+                <p>Designing and implementing secure identity and access management, automating privileged-access workflows and deploying enterprise CyberArk environments.</p>
+                <div class="pair">
+                    <div><h3>Automation and cost</h3><ul><li>Wrote bulk platform update and license recovery scripts that avoided buying more CyberArk licenses.</li><li>Streamlined 5+ years of legacy CPM rule sets, improving CyberArk performance and cutting system overhead.</li><li>Implemented Patchbot management for PassM Production, USTest and EAD servers.</li></ul></div>
+                    <div><h3>Audit and risk</h3><ul><li>Remediated a critical security vulnerability in PassM.</li><li>Audited safes across Windows platforms, finding misallocated entries and improving password automation coverage.</li><li>Rationalized ITP records, removing duplicate and obsolete entries.</li><li>Issued 60+ certificates for vulnerability scanners to meet new security policy.</li></ul></div>
+                </div>
+            </div>
+            <div class="side"><h3>Major defense contractor</h3><p>2019 to present</p><h3>Data center move</h3><p>Supported the PassM migration from Denver to Dallas with minimal downtime.</p></div>
+        </section>
+
+        <section class="layer long plum" id="credentials">
+            <div class="main">
+                <h2>Credentials</h2>
+                <div class="pair">
+                    <div><h3>CyberArk</h3><ul><li>Sentry</li><li>Defender</li><li>Alero Remote Access</li></ul></div>
+                    <div><h3>AWS</h3><ul><li>Solutions Architect – Associate</li><li>SysOps Administrator – Associate</li><li>Certified Cloud Practitioner</li></ul></div>
+                    <div><h3>CompTIA</h3><ul><li>Security+</li><li>Cloud+</li><li>Network+</li><li>A+</li></ul></div>
+                    <div><h3>Also held</h3><ul><li>ITIL 4 Foundations, PeopleCert</li><li>Linux Essentials, LPI</li></ul></div>
+                </div>
+            </div>
+            <div class="side"><h3>B.S. Cloud Computing</h3><p>Western Governors University (WGU)</p></div>
+        </section>
+
+        <section class="layer long loam" id="skills">
+            <div class="main">
+                <h2>Skills</h2>
+                <div class="pair">
+                    <div><h3>CyberArk and PAM</h3><p>PAS Suite, CPM, PVWA, PSM, PACLI, REST API, Alero, Vault administration, safe management, onboarding automation</p></div>
+                    <div><h3>Security and IAM</h3><p>Privileged access management, identity lifecycle, access reviews, ITIL 4 practices, firewall segmentation, vulnerability scanning, network protocols (TCP/IP, NAT, DNS, DHCP)</p></div>
+                    <div><h3>Scripting and automation</h3><p>PowerShell, Bash, Python (basic), CLI tools, Task Scheduler, reporting automation, Linux shell</p></div>
+                    <div><h3>Cloud and infrastructure</h3><p>AWS (IAM, EC2, S3, CloudWatch, Cost Explorer), AWS GovCloud, Windows Server 2012–2019, Active Directory, Group Policy, DNS, VMware</p></div>
+                    <div><h3>Tools and monitoring</h3><p>Wireshark, tracert, nslookup, netstat, Event Viewer, CloudWatch, Cost Explorer, ITIL ticketing</p></div>
+                    <div><h3>DevOps and CI/CD</h3><p>GitLab Pipelines (build to S3 deploy), Git, Jira, Confluence</p></div>
+                </div>
+            </div>
+            <div class="side"><h3>Full-stack development</h3><p>React, TypeScript, Python</p><h3>Containers</h3><p>Docker (home use, Pi-hole), Kubernetes and EKS (lab exposure)</p></div>
+        </section>
+
+        <section class="layer long bedrock" id="contact">
+            <div class="room">
+                <h2>Send me a message</h2>
+                <p>Got an opportunity or a question? I'll get back to you as soon as possible.</p>
+                <form id="contact-form">
+                    <label>Name <input name="name" type="text" autocomplete="name" required></label>
+                    <label>Email <input name="email" type="email" autocomplete="email" required></label>
+                    <label class="wide">Message <textarea name="message" required></textarea></label>
+                    <button class="button primary" type="submit">Send message</button>
+                </form>
+                <p id="form-response" role="status"></p>
+            </div>
+            <div class="side">
+                <h3>Elsewhere</h3>
                 <ul>
-                    <li>Raised PassM Cybersecurity Scorecard from 400 – 700 (Red to Green status).</li>
-                    <li>Completed ITP record rationalization, eliminating duplicate/obsolete entries and improving audit
-                        readiness.</li>
-                    <li>Developed bulk platform update and license recovery scripts that prevented the purchase of
-                        additional CyberArk licensing, delivering cost avoidance.</li>
-                    <li>Implemented Patchbot management for PassM Production, USTest, and EAD Servers.</li>
-                    <li>Streamlined and reduced 5+ years of legacy CPM rule sets, improving CyberArk performance and
-                        reducing system overhead.</li>
-                    <li>Developed a PowerShell script to update Vault Admin permissions across 7,500+ safes, improving
-                        audit readiness and consistency.</li>
-                    <li>Issued 60+ certificates for vulnerability scanners to meet evolving corporate security policy
-                        requirements.</li>
-                    <li>Supported PassM migration from Denver to Dallas data center, ensuring system continuity and
-                        minimal downtime.</li>
-                    <li>Conducted safes audit across Windows platforms, identifying misallocated entries and optimizing
-                        password automation coverage.</li>
-                    <li>Remediated critical security vulnerability in PassM, enhancing protection against unauthorized
-                        access.</li>
-                    <li>Led feasibility study for migrating PassM to AWS GovCloud; identified key cost benefits and
-                        technical constraints.</li>
+                    <li><a href="https://www.linkedin.com/in/brad-herrington/">LinkedIn</a></li>
+                    <li><a href="https://github.com/Get-PrivilegedLogic">GitHub</a></li>
+                    <li><a href="brad-herrington-resume.pdf" download>Resume (PDF)</a></li>
                 </ul>
+                <h3>Location</h3><p>Remote, United States</p>
+                <h3>Visitors</h3><p class="count" id="visitor-count">Loading</p>
             </div>
         </section>
-        <section id="projects">
-            <h2 class="section"><i class="fas fa-rocket"></i> Personal Projects</h2>
-            <div class="experience-card">
-                <ul>
-                    <li><strong>ISS Tracker</strong> – Full-stack web app built with React + TypeScript (HTML5/CSS3)
-                        front-end and a Python-based AWS Lambda back-end behind API Gateway. Data is persisted in
-                        DynamoDB; the static site is hosted on S3 with CloudFront, secured by HTTPS and strict CORS
-                        policies. <a href="https://cloudcrafted.dev/iss-tracker/index.html"
-                            target="_blank">cloudcrafted.dev/iss-tracker</a></li>
-                    <li><strong>Sleuthwork.app</strong> – Puzzle-game platform using the same stack (React + TypeScript
-                        UI, Python + Lambda API, DynamoDB, S3/CloudFront). Implements HTTPS, CORS, and least-privilege
-                        IAM roles for all AWS resources. <a href="https://sleuthwork.app"
-                            target="_blank">sleuthwork.app</a></li>
-                </ul>
-            </div>
-        </section>
+    </main>
 
-        <section id="certifications">
-            <h2 class="section"><i class="fas fa-certificate"></i> Certifications</h2>
-            <div class="experience-card">
-                <ul>
-                    <li><i class="fas fa-award"></i> CyberArk Sentry Certification</li>
-                    <li><i class="fas fa-shield-alt"></i> CyberArk Defender Certification</li>
-                    <li><i class="fab fa-aws"></i> AWS Certified Cloud Practitioner</li>
-                    <li><i class="fas fa-desktop"></i> CompTIA A+ Certification</li>
-                    <li><i class="fas fa-network-wired"></i> CompTIA Network+ Certification</li>
-                    <li><i class="fas fa-cloud"></i> CompTIA Cloud+ Certification</li>
-                    <li><i class="fas fa-lock"></i> CompTIA Security+ Certification</li>
-                    <li><i class="fas fa-mobile-alt"></i> CyberArk Alero Remote Access Certification</li>
-                    <li><i class="fas fa-cogs"></i> ITIL 4 Foundations by PeopleCert</li>
-                    <li><i class="fab fa-linux"></i> LPI Linux Essentials</li>
-                    <li><i class="fab fa-aws"></i> AWS Solutions Architect – Associate (in progress, expected Q2
-                        2026)</li>
-                    <li><i class="fab fa-aws"></i> AWS SysOps Administrator – Associate (in progress, expected Q2
-                        2026)</li>
-                </ul>
-            </div>
-        </section>
+    <footer class="site-foot"><p>&copy; <span id="year">2026</span> Brad Herrington</p></footer>
 
-        <section id="education">
-            <h2 class="section"><i class="fas fa-graduation-cap"></i> Education</h2>
-            <div class="experience-card">
-                <p>Bachelor of Science, Cloud Computing (Expected Apr 2026), Western Governors University (WGU)</p>
-            </div>
-        </section>
-
-        <section id="contact">
-            <h2 class="section"><i class="fas fa-envelope"></i> Contact Me</h2>
-            <p class="contact-intro">Got an opportunity or question? Send me a message using the form below and I'll get
-                back to you as soon as possible.</p>
-            <div id="form-response" style="margin-top: 1rem; font-weight: bold;"></div>
-
-            <form id="contact-form">
-                <label for="name">Name:</label>
-                <input id="name" name="name" required="" type="text" />
-
-                <label for="email">Email:</label>
-                <input id="email" name="email" required="" type="email" />
-
-                <label for="message">Message:</label>
-                <textarea id="message" name="message" required="" rows="4"></textarea>
-
-                <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
-            </form>
-
-            <div class="visitor-counter">
-                <i class="fas fa-eye"></i> Visitor Count: <span id="visitor-count">Loading...</span>
-            </div>
-        </section>
-
-        <footer>
-            <div class="social-links">
-                <a href="https://github.com/Get-PrivilegedLogic" target="_blank" class="social-icon" title="GitHub"
-                    aria-label="GitHub Profile">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/brad-herrington/" target="_blank" class="social-icon"
-                    title="LinkedIn" aria-label="LinkedIn Profile">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-            </div>
-            <p>&copy;
-                <script>document.write(new Date().getFullYear())</script> Brad Herrington | CloudCrafted.dev
-            </p>
-        </footer>
-
-        <button id="scroll-top" title="Scroll to top" aria-label="Scroll to top">
-            <i class="fas fa-arrow-up"></i>
-        </button>
-
-        <script type="module" src="contact.js"></script>
-        <script type="module" src="counter.js"></script>
-        <script type="module" src="script.js"></script>
-
+    <script type="module" src="contact.js"></script>
+    <script type="module" src="counter.js"></script>
+    <script type="module" src="script.js"></script>
 </body>
 
 </html>

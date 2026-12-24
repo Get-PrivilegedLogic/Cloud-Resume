@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-24T19:52:54.988236+00:00",
+  "title": "Design System: CloudCrafted.dev",
+  "extensions": {
+    "colorMeta": {
+      "orbit": {
+        "role": "tertiary",
+        "displayName": "Orbit",
+        "canonical": "#10243a",
+        "tonalRamp": [
+          "#172635",
+          "#1d426a",
+          "#2a5e97",
+          "#367ac5",
+          "#6298d4",
+          "#90b6e0",
+          "#bdd4ed",
+          "#edf2f7"
+        ]
+      },
+      "high-sky": {
+        "role": "tertiary",
+        "displayName": "High Sky",
+        "canonical": "#1f5f96",
+        "tonalRamp": [
+          "#152838",
+          "#174770",
+          "#2165a0",
+          "#2b84d0",
+          "#59a0dd",
+          "#89bbe7",
+          "#bad7f1",
+          "#ecf3f8"
+        ]
+      },
+      "sky": {
+        "role": "primary",
+        "displayName": "Sky",
+        "canonical": "#7fcbea",
+        "tonalRamp": [
+          "#132e39",
+          "#135874",
+          "#1b7ea6",
+          "#23a4d8",
+          "#53b9e3",
+          "#85cdeb",
+          "#b7e2f3",
+          "#ecf5f9"
+        ]
+      },
+      "cloud": {
+        "role": "tertiary",
+        "displayName": "Cloud",
+        "canonical": "#a5dcf2",
+        "tonalRamp": [
+          "#122f3a",
+          "#115976",
+          "#187fa9",
+          "#20a6dc",
+          "#50bbe6",
+          "#83cfed",
+          "#b6e3f4",
+          "#ecf5f9"
+        ]
+      },
+      "grass": {
+        "role": "tertiary",
+        "displayName": "Grass",
+        "canonical": "#2f7d4f",
+        "tonalRamp": [
+          "#1a3224",
+          "#25623e",
+          "#358c59",
+          "#45b773",
+          "#6dc893",
+          "#98d8b2",
+          "#c2e8d2",
+          "#eef6f2"
+        ]
+      },
+      "clay": {
+        "role": "primary",
+        "displayName": "Clay",
+        "canonical": "#b94e29",
+        "tonalRamp": [
+          "#371e15",
+          "#6e2f18",
+          "#9e4323",
+          "#ce572e",
+          "#db7c5b",
+          "#e5a28b",
+          "#f0c8ba",
+          "#f8efed"
+        ]
+      },
+      "iron": {
+        "role": "primary",
+        "displayName": "Iron",
+        "canonical": "#8f3328",
+        "tonalRamp": [
+          "#351a17",
+          "#69261d",
+          "#97362a",
+          "#c44637",
+          "#d36e62",
+          "#e09990",
+          "#edc3be",
+          "#f7eeed"
+        ]
+      },
+      "deep": {
+        "role": "primary",
+        "displayName": "Deep",
+        "canonical": "#6a2430",
+        "tonalRamp": [
+          "#33191e",
+          "#65222e",
+          "#903141",
+          "#bc4055",
+          "#cc697a",
+          "#db95a1",
+          "#eac0c8",
+          "#f7eeef"
+        ]
+      },
+      "plum": {
+        "role": "primary",
+        "displayName": "Plum",
+        "canonical": "#4c1d2b",
+        "tonalRamp": [
+          "#321a21",
+          "#622537",
+          "#8c354f",
+          "#b64567",
+          "#c86e89",
+          "#d898ab",
+          "#e8c2ce",
+          "#f6eef1"
+        ]
+      },
+      "loam": {
+        "role": "primary",
+        "displayName": "Loam",
+        "canonical": "#3b1826",
+        "tonalRamp": [
+          "#321b24",
+          "#60273e",
+          "#893858",
+          "#b34973",
+          "#c57192",
+          "#d69ab2",
+          "#e7c3d2",
+          "#f6eef1"
+        ]
+      },
+      "bedrock": {
+        "role": "primary",
+        "displayName": "Bedrock",
+        "canonical": "#260f1a",
+        "tonalRamp": [
+          "#321b26",
+          "#612642",
+          "#8a375f",
+          "#b4477b",
+          "#c66f99",
+          "#d799b7",
+          "#e7c3d4",
+          "#f6eef2"
+        ]
+      },
+      "lamp": {
+        "role": "secondary",
+        "displayName": "Lamp",
+        "canonical": "#ffd35c",
+        "tonalRamp": [
+          "#41330b",
+          "#876200",
+          "#c18d00",
+          "#fbb800",
+          "#ffc937",
+          "#ffd971",
+          "#ffe8ab",
+          "#fbf6e9"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#10243a",
+        "tonalRamp": [
+          "#172635",
+          "#1d426a",
+          "#2a5e97",
+          "#367ac5",
+          "#6298d4",
+          "#90b6e0",
+          "#bdd4ed",
+          "#edf2f7"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page name, once per page"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Groups and side notes"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text"
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "hover",
+        "value": "0.2s ease",
+        "purpose": "Button color change"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "1240px"
+      },
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action on sky or lamp.",
+      "html": "<a class=\"ds-primary\" href=\"#\">Send me a message</a>",
+      "css": ".ds-primary{display:inline-block;padding:.8rem 1.4rem;border:2px solid #10243a;border-radius:5px;background:#10243a;color:#fff;font:700 1.0625rem/1.4 'Sofia Sans',sans-serif;text-decoration:none;transition:background-color .2s,color .2s}.ds-primary:hover{background:#fff;color:#10243a}.ds-primary:active{opacity:.85}.ds-primary:focus-visible{outline:3px solid #10243a;outline-offset:3px;box-shadow:0 0 0 3px #fff}"
+    },
+    {
+      "name": "Primary Button, dark ground",
+      "kind": "button",
+      "refersTo": "button-primary-dark-ground",
+      "description": "Main action on dark bands.",
+      "html": "<a class=\"ds-lamp\" href=\"#\">Open ISS Tracker</a>",
+      "css": ".ds-lamp{display:inline-block;padding:.8rem 1.4rem;border:2px solid #ffd35c;border-radius:5px;background:#ffd35c;color:#10243a;font:700 1.0625rem/1.4 'Sofia Sans',sans-serif;text-decoration:none;transition:background-color .2s,color .2s}.ds-lamp:hover{background:#fff;color:#10243a}.ds-lamp:active{opacity:.85}.ds-lamp:focus-visible{outline:3px solid #10243a;outline-offset:3px;box-shadow:0 0 0 3px #fff}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "description": "Second action on sky.",
+      "html": "<a class=\"ds-second\" href=\"#\">Download resume</a>",
+      "css": ".ds-second{display:inline-block;padding:.8rem 1.4rem;border:2px solid #10243a;border-radius:5px;background:transparent;color:#10243a;font:700 1.0625rem/1.4 'Sofia Sans',sans-serif;text-decoration:none;transition:background-color .2s,color .2s}.ds-second:hover{background:#10243a;color:#fff}.ds-second:active{opacity:.85}.ds-second:focus-visible{outline:3px solid #10243a;outline-offset:3px;box-shadow:0 0 0 3px #fff}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Form field with a visible label.",
+      "html": "<label class=\"ds-label\">Name <input class=\"ds-input\" type=\"text\"></label>",
+      "css": ".ds-label{display:grid;gap:.35rem;font:700 1.125rem 'Sofia Sans',sans-serif;color:#10243a}.ds-input{padding:.75rem .85rem;border:2px solid #10243a;border-radius:4px;background:#fff;color:#10243a;font:500 1.0625rem/1.4 'Sofia Sans',sans-serif}.ds-input:hover{background:#fff}.ds-input:focus-visible{outline:3px solid #10243a;outline-offset:3px}"
+    },
+    {
+      "name": "Lift",
+      "kind": "custom",
+      "description": "Rides the shaft on scroll and links to the top.",
+      "html": "<a class=\"ds-lift\" href=\"#\" aria-label=\"Back to top\"><svg width=\"22\" viewBox=\"0 0 22 22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M11 19V4M4 11l7-7 7 7\"/></svg></a>",
+      "css": ".ds-lift{display:grid;place-items:center;width:44px;height:62px;border-radius:3px;background:#ffd35c;color:#10243a}.ds-lift:hover{background:#fff}.ds-lift:active{opacity:.85}.ds-lift:focus-visible{outline:3px solid #10243a;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Cutaway",
+    "overview": "Every page is one slice through the world. Cloud work lives in the sky, access work lives underground, and scrolling down means going deeper. The homepage runs from sky to bedrock. The projects page runs from orbit to ground level.\n\nThe look is flat, saturated and calm. Large condensed type carries the energy, so decoration stays small. It avoids flashy effects, corporate templates, hacker cliches and playfulness.",
+    "keyCharacteristics": [
+      "Full-width bands of solid color with wavy boundaries",
+      "Very large condensed headings over plain, readable text",
+      "One yellow accent for light: the lift, the contact room and actions on dark ground"
+    ],
+    "rules": [
+      {
+        "name": "The Depth Rule",
+        "body": "Colors get darker going down and never lighten again. Skipping a layer is fine; reversing is not.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lamp Rule",
+        "body": "Yellow means light or action. It is never a section background or decoration.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do place cloud content above the horizon and access work below it.",
+      "Do use real screenshots, with their origin embedded in the file.",
+      "Do keep text at 4.5:1 contrast or better on every band."
+    ],
+    "donts": [
+      "Don't break the depth order or lighten a lower layer.",
+      "Don't add gradients, glows, shadows or card grids.",
+      "Don't use padlocks, terminals or glowing code.",
+      "Don't add more earth illustration around text; the bands already carry the idea."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "c312cc3f1d1caa98fffe09db0452c00add3a72ece27060f1f86647725bc3c21e"
+  }
+}

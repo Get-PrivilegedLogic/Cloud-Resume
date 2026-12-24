@@ -1,189 +1,63 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
 <head>
-    <meta name="description"
-        content="Brad Herrington – Projects | Cloud Security Engineer | IAM Specialist | CloudCrafted.dev">
-    <meta name="keywords" content="AWS, CyberArk, Cloud Resume, IAM, Cloud Security, Projects, Portfolio">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Brad Herrington</title>
+    <meta name="description" content="Brad Herrington – Projects | Cloud Security Engineer | IAM Specialist | CloudCrafted.dev">
     <meta name="author" content="Brad Herrington">
-    <!-- Open Graph / Social Preview -->
     <meta property="og:title" content="Brad Herrington – Cloud Projects">
     <meta property="og:description" content="CloudCrafted.dev – View my cloud computing and security projects.">
-
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Projects | Brad Herrington</title>
-    <link href="style.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preload" href="assets/fonts/sofia-sans-extra-condensed-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-    <header>
-        <div class="header-container">
-            <a href="index.html" class="logo">CloudCrafted.dev</a>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
-                    <li><a href="projects.html" class="active">Projects</a></li>
-                    <li>
-                        <a href="brad-herrington-resume.pdf" download class="pdf-button"><i class="fas fa-file-pdf"></i>
-                            Resume PDF</a>
-                    </li>
-                </ul>
+    <main>
+        <section class="band orbit" id="iss-tracker">
+            <nav class="site-nav" aria-label="Main">
+                <a class="brand" href="index.html">CloudCrafted.dev</a>
+                <a href="index.html#experience">Experience</a>
+                <a href="projects.html" aria-current="page">Projects</a>
+                <a href="index.html#credentials">Credentials</a>
+                <a href="index.html#contact">Contact</a>
             </nav>
-        </div>
-    </header>
-
-    <div class="container">
-        <section id="projects-intro">
-            <h1>My Projects</h1>
-            <p class="projects-intro">Explore my cloud computing and security projects. Each project demonstrates
-                different skills and technologies I've worked with.</p>
-        </section>
-
-        <section id="projects">
-            <!-- Project Grid -->
-            <div class="projects-grid"> <!-- Cloud Resume Project -->
-                <div class="project-card">
-                    <div class="project-image cloud-resume-image">
-                        <img src="assets/cloud-resume-header.png" alt="CloudCrafted.dev - Cloud Resume Project"
-                            onerror="this.src='assets/cloud-resume-placeholder.svg'">
-                    </div>
-                    <div class="project-content">
-                        <h3>Cloud Resume Challenge</h3>
-                        <p class="project-description">A serverless resume website built with AWS services including S3,
-                            CloudFront, API Gateway, Lambda, and DynamoDB.</p>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">AWS</span>
-                            <span class="tech-tag">HTML/CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Serverless</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Get-PrivilegedLogic/Cloud-Resume" target="_blank"
-                                class="project-link">
-                                <i class="fab fa-github"></i> View Code
-                            </a>
-                        </div>
-                    </div>
-                </div> <!-- ISS Tracker Project -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/iss-tracker-placeholder.svg"
-                            alt="ISS Tracker - Real-time International Space Station Location">
-                    </div>
-                    <div class="project-content">
-                        <h3>ISS Tracker</h3>
-                        <p class="project-description">A real-time International Space Station tracker that shows the
-                            current position and trajectory of the ISS on an interactive map.</p>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">API Integration</span>
-                            <span class="tech-tag">Leaflet.js</span>
-                            <span class="tech-tag">Real-time Data</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="iss-tracker/index.html" class="project-link primary-link">
-                                <i class="fas fa-external-link-alt"></i> View Project
-                            </a>
-                            <a href="https://github.com/Get-PrivilegedLogic/cloudcrafted-iss-tracker" target="_blank"
-                                class="project-link">
-                                <i class="fab fa-github"></i> View Code
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Sleuthwork Project -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/sleuthwork-placeholder.svg"
-                            alt="Sleuthwork - Daily Murder Mystery Logic Puzzles">
-                    </div>
-                    <div class="project-content">
-                        <h3>Sleuthwork</h3>
-                        <p class="project-description">A daily logic puzzle game where players solve murder mysteries
-                            through pure deduction as Detective Marlowe Finch. Features interconnected grids,
-                            progressive hints, and solve time tracking.</p>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">React</span>
-                            <span class="tech-tag">TypeScript</span>
-                            <span class="tech-tag">AWS S3</span>
-                            <span class="tech-tag">CloudFront</span>
-                            <span class="tech-tag">Tailwind CSS</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://sleuthwork.app" target="_blank" class="project-link primary-link">
-                                <i class="fas fa-external-link-alt"></i> View Project
-                            </a>
-                            <a href="https://github.com/Get-PrivilegedLogic/Sleuthwork" target="_blank"
-                                class="project-link">
-                                <i class="fab fa-github"></i> View Code
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Hybrid Cloud Capstone Project -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/capstone-placeholder.svg"
-                            alt="Hybrid Cloud Network - WGU Capstone Project">
-                    </div>
-                    <div class="project-content">
-                        <h3>Hybrid Cloud Infrastructure</h3>
-                        <p class="project-description">A WGU Capstone demonstrating hybrid cloud networking with on-premises GNS3 simulation integrated with AWS via Site-to-Site VPN. Features VLAN segmentation, inter-VLAN routing, and comprehensive security controls.</p>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">GNS3</span>
-                            <span class="tech-tag">AWS VPC</span>
-                            <span class="tech-tag">VPN</span>
-                            <span class="tech-tag">Cisco IOS</span>
-                            <span class="tech-tag">Network Security</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/Get-PrivilegedLogic/Openframe-Studios-Capstone" target="_blank"
-                                class="project-link">
-                                <i class="fab fa-github"></i> View Code
-                            </a>
-                        </div>
-                    </div>
-                </div>
+            <h1>Projects</h1>
+            <div class="project full">
+                <div class="shot"><img src="assets/project-iss-tracker.jpg" width="1280" height="800" alt="ISS Tracker showing the station over the North Pacific with its orbit drawn on a satellite map"></div>
+                <div><h2>ISS Tracker</h2><p>Shows where the International Space Station is right now, its orbit path and who is on board.</p><p class="stack">JavaScript, Leaflet, public APIs, S3, CloudFront</p><div class="actions"><a class="button primary" href="iss-tracker/index.html">Open ISS Tracker</a><a class="button second" href="https://github.com/Get-PrivilegedLogic/cloudcrafted-iss-tracker">View code</a></div></div>
             </div>
         </section>
-    </div>
 
-    <footer>
-        <div class="social-links">
-            <a href="https://github.com/Get-PrivilegedLogic" target="_blank" class="social-icon" title="GitHub"
-                aria-label="GitHub Profile">
-                <i class="fab fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/brad-herrington/" target="_blank" class="social-icon" title="LinkedIn"
-                aria-label="LinkedIn Profile">
-                <i class="fab fa-linkedin"></i>
-            </a>
-        </div>
-        <p>&copy;
-            <script>document.write(new Date().getFullYear())</script> Brad Herrington | CloudCrafted.dev
-        </p>
-    </footer>
+        <section class="band high" id="sleuthwork">
+            <div class="project flip">
+                <div class="shot"><img src="assets/project-sleuthwork.jpg" width="1280" height="800" alt="Sleuthwork home screen with Story Mode and Daily Puzzle" loading="lazy"></div>
+                <div><h2>Sleuthwork</h2><p>A daily logic puzzle game. Players solve murder mysteries by pure deduction, with interconnected grids, progressive hints and solve times.</p><p class="stack">React, TypeScript, Tailwind CSS, S3, CloudFront, GitHub Actions</p><div class="actions"><a class="button primary" href="https://sleuthwork.app">Play Sleuthwork</a><a class="button second" href="https://github.com/Get-PrivilegedLogic/Sleuthwork">View code</a></div></div>
+            </div>
+        </section>
 
-    <button id="scroll-top" title="Scroll to top" aria-label="Scroll to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
+        <section class="band low" id="this-site">
+            <div class="project ">
+                <div class="shot"><img src="assets/project-this-site.jpg" width="1280" height="800" alt="The CloudCrafted.dev homepage" loading="lazy"></div>
+                <div><h2>This site</h2><p>A serverless resume. Pages come from a private S3 bucket through CloudFront. The contact form and visitor counter run on API Gateway and Lambda, and every push deploys through GitHub Actions.</p><p class="stack">HTML, CSS, JavaScript, Python, S3, CloudFront, API Gateway, Lambda, DynamoDB, SES</p><div class="actions"><a class="button primary" href="https://github.com/Get-PrivilegedLogic/Cloud-Resume">View code</a></div></div>
+            </div>
+        </section>
 
+        <section class="band surface" id="hybrid-cloud">
+            <div class="project flip">
+                <div class="shot"><img src="assets/project-hybrid-cloud.jpg" width="1197" height="847" alt="GNS3 topology: an internet connection, firewall and core switch feeding office workstations, servers and guest access" loading="lazy"></div>
+                <div><h2>Hybrid Cloud Infrastructure</h2><p>My WGU capstone. A simulated office network joined to AWS by Site-to-Site VPN, with VLAN segmentation, inter-VLAN routing and tested access controls.</p><p class="stack">GNS3, Cisco IOS, AWS VPC, EC2, Site-to-Site VPN</p><div class="actions"><a class="button primary" href="https://github.com/Get-PrivilegedLogic/Openframe-Studios-Capstone">View code</a></div></div>
+            </div>
+        </section>
+
+        <section class="band end" style="--soil: var(--bedrock)">
+            <h2>Want to talk about any of these?</h2>
+            <div class="actions"><a class="button primary" href="index.html#contact">Send me a message</a><a class="button second" href="brad-herrington-resume.pdf" download>Download resume</a></div>
+        </section>
+    </main>
+    <footer class="site-foot"><p>&copy; <span id="year">2026</span> Brad Herrington</p></footer>
     <script type="module" src="script.js"></script>
-
 </body>
 
 </html>

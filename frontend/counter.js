@@ -22,17 +22,6 @@ fetch(CONFIG.API_ENDPOINTS.VISITOR_COUNTER)
 
     visitorCountElement.textContent = "0";
     animateValue(visitorCountElement, 0, parseInt(data.count), 1500);
-
-    // Add a glow effect once loaded
-    setTimeout(() => {
-      const counterContainer = visitorCountElement.closest('.visitor-counter');
-      if (counterContainer) {
-        counterContainer.style.boxShadow = '0 0 15px rgba(14, 165, 233, 0.6)';
-        setTimeout(() => {
-          counterContainer.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
-        }, 1000);
-      }
-    }, 1500);
   })
   .catch(error => {
     console.error("Visitor count failed:", error);
