@@ -1,121 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>ISS Tracker – CloudCrafted.dev</title>
+  <meta name="description" content="See where the International Space Station is right now, where it is heading and who is on board.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Leaflet -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <!-- Leaflet Terminator (day/night) -->
-  <script src="https://unpkg.com/@joergdietrich/leaflet.terminator@1.0.0/L.Terminator.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <!-- Day and night shading -->
+  <script defer src="https://unpkg.com/@joergdietrich/leaflet.terminator@1.0.0/L.Terminator.js" integrity="sha256-hfZoLKHov8w/oA11Uc0Grg6lRTOuyTGY7geKPnYnang=" crossorigin=""></script>
+  <!-- Orbit calculations -->
+  <script defer src="https://unpkg.com/satellite.js@6.0.2/dist/satellite.min.js" integrity="sha256-FEiPyRCSCSTmYW8H+VC6MHWG4I+7g3QH2P4EyTmyBZ8=" crossorigin=""></script>
+  <script defer src="app.js"></script>
 </head>
-<body>  
-  <div class="nav-bar">
-    <a href="../index.html" class="back-link"><i class="fas fa-home"></i> Back to CloudCrafted.dev</a>
-    <span class="title">🛰️ ISS Live Tracker <span id="status-indicator" title="Loading ISS position...">⏳</span></span>
-  </div>  <div class="info-header">
-    <div class="header-content">
-      <h1>International Space Station - Live Position Tracker</h1>
-      <div class="orbital-data">
-        <div class="data-group">
-          <div class="data-label">Latitude</div>
-          <div id="iss-latitude" class="data-value">--°</div>
-        </div>
-        <div class="data-group">
-          <div class="data-label">Longitude</div>
-          <div id="iss-longitude" class="data-value">--°</div>
-        </div>
-        <div class="data-group">
-          <div class="data-label">Altitude</div>
-          <div id="iss-altitude" class="data-value">-- mi</div>
-        </div>
-        <div class="data-group">
-          <div class="data-label">Speed</div>
-          <div id="iss-velocity" class="data-value">-- mph</div>
-        </div>
-        <div class="data-group">
-          <div class="data-label">Updated</div>
-          <div id="update-time" class="data-value">--:--:--</div>
-        </div>
-      </div>
+<body>
+  <header>
+    <nav class="nav-bar" aria-label="Main">
+      <a href="../index.html" class="back-link"><i class="fas fa-home" aria-hidden="true"></i> Back to CloudCrafted.dev</a>
+      <span id="status" class="status" role="status">Connecting</span>
+    </nav>
+    <div class="info-header">
+      <h1>International Space Station: Live Position</h1>
+      <dl class="orbital-data">
+        <div class="data-group"><dt class="data-label">Latitude</dt><dd id="iss-latitude" class="data-value">--</dd></div>
+        <div class="data-group"><dt class="data-label">Longitude</dt><dd id="iss-longitude" class="data-value">--</dd></div>
+        <div class="data-group"><dt class="data-label">Altitude</dt><dd id="iss-altitude" class="data-value">--</dd></div>
+        <div class="data-group"><dt class="data-label">Speed</dt><dd id="iss-velocity" class="data-value">--</dd></div>
+        <div class="data-group location-group"><dt class="data-label">Over</dt><dd id="iss-location" class="data-value">--</dd></div>
+      </dl>
     </div>
-  </div>  <!-- Live Feed Toggle Button -->
-  <button id="livefeed-toggle" class="livefeed-toggle" aria-label="Toggle live feed">
-    <i class="fas fa-video"></i>
-  </button>
+  </header>
 
-  <!-- Live Feed Panel -->
-  <div id="livefeed-panel" class="livefeed-panel">
-    <div class="livefeed-panel-header">
-      <h2><i class="fas fa-satellite-dish"></i> Live ISS View</h2>
-      <button id="livefeed-close" class="livefeed-close" aria-label="Close live feed">
-        <i class="fas fa-times"></i>
-      </button>
-    </div>
-    <div class="livefeed-content">
-      <div class="livefeed-wrapper">
-        <iframe
-          id="livefeed-iframe"
-          src="about:blank"
-          data-src="https://ustream.tv/embed/17074538?html5ui=1&autoplay=true&mute=true"
-          title="Live ISS Stream - NASA TV"
-          frameborder="0"
-          allow="autoplay; fullscreen"
-          allowfullscreen>
-        </iframe>
-      </div>
-      <div class="livefeed-info">
-        <p><i class="fas fa-info-circle"></i> Live HD views from the ISS. Screen may show "off air" during signal loss or scheduled breaks.</p>
-      </div>
-      <div class="livefeed-links">
-        <span class="livefeed-links-label">Watch live on:</span>
-        <a href="https://www.nasa.gov/nasatv" target="_blank" rel="noopener" class="livefeed-link-btn">
-          <i class="fas fa-satellite-dish"></i> NASA TV
-        </a>
-        <a href="https://www.youtube.com/@NASA/live" target="_blank" rel="noopener" class="livefeed-link-btn">
-          <i class="fab fa-youtube"></i> YouTube
-        </a>
-        <a href="https://isslivenow.com/" target="_blank" rel="noopener" class="livefeed-link-btn">
-          <i class="fas fa-globe"></i> ISS Live Now
-        </a>
-      </div>
-    </div>
-    <div class="livefeed-panel-footer">
-      <a href="https://www.nasa.gov/live" target="_blank" rel="noopener">
-        <i class="fas fa-external-link-alt"></i> NASA Live
-      </a>
-    </div>
-  </div>
+  <main>
+    <div id="map-container" role="region" aria-label="Map of the space station's position and orbit"></div>
+    <ul class="legend" aria-label="Map key">
+      <li><span class="key key-past"></span>Last 45 minutes</li>
+      <li><span class="key key-next"></span>Next orbit</li>
+      <li><span class="key key-night"></span>Night</li>
+    </ul>
+    <button id="follow" class="follow" type="button" hidden>Follow the ISS</button>
 
-  <!-- Crew Panel Toggle Button -->
-  <button id="crew-toggle" class="crew-toggle" aria-label="Toggle crew panel">
-    <i class="fas fa-users"></i>
-    <span class="crew-count">--</span>
-  </button>
+    <button id="livefeed-toggle" class="round-toggle livefeed-toggle" type="button" aria-label="Live camera" aria-expanded="false" aria-controls="livefeed-panel"><i class="fas fa-video" aria-hidden="true"></i></button>
+    <button id="crew-toggle" class="round-toggle crew-toggle" type="button" aria-label="Crew" aria-expanded="false" aria-controls="crew-panel"><i class="fas fa-users" aria-hidden="true"></i><span class="crew-count" hidden></span></button>
 
-  <!-- Crew Information Panel -->
-  <div id="crew-panel" class="crew-panel">
-    <div class="crew-panel-header">
-      <h2><i class="fas fa-user-astronaut"></i> Crew Aboard ISS</h2>
-      <button id="crew-close" class="crew-close" aria-label="Close crew panel">
-        <i class="fas fa-times"></i>
-      </button>
-    </div>
-    <div id="crew-list" class="crew-list">
-      <div class="crew-loading">
-        <i class="fas fa-spinner fa-spin"></i> Loading crew data...
+    <section id="livefeed-panel" class="panel livefeed-panel" aria-labelledby="livefeed-title" inert>
+      <div class="panel-header">
+        <h2 id="livefeed-title"><i class="fas fa-satellite-dish" aria-hidden="true"></i> Live camera</h2>
+        <button class="panel-close" type="button" aria-label="Close live camera"><i class="fas fa-times" aria-hidden="true"></i></button>
       </div>
-    </div>
-    <div class="crew-panel-footer">
-      <span id="crew-updated">Last updated: --:--:--</span>
-    </div>
-  </div>
+      <div class="panel-body">
+        <div class="livefeed-wrapper">
+          <iframe id="livefeed-iframe" title="NASA live video from the International Space Station" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p class="livefeed-info">NASA's official stream from the station. The picture goes dark on the night side of Earth and cuts out when the station loses signal.</p>
+        <p class="livefeed-links-label">Not playing? Try one of these:</p>
+        <a href="https://www.youtube.com/@NASA/streams" target="_blank" rel="noopener" class="livefeed-link-btn"><i class="fab fa-youtube" aria-hidden="true"></i> NASA live streams on YouTube</a>
+        <a href="https://isslivenow.com/" target="_blank" rel="noopener" class="livefeed-link-btn"><i class="fas fa-globe" aria-hidden="true"></i> ISS Live Now</a>
+      </div>
+    </section>
 
-  <div id="map-container"></div>
-  <script src="app.js"></script>
+    <section id="crew-panel" class="panel crew-panel" aria-labelledby="crew-title" inert>
+      <div class="panel-header">
+        <h2 id="crew-title"><i class="fas fa-user-astronaut" aria-hidden="true"></i> Crew aboard the ISS</h2>
+        <button class="panel-close" type="button" aria-label="Close crew"><i class="fas fa-times" aria-hidden="true"></i></button>
+      </div>
+      <div id="crew-list" class="panel-body"><p class="crew-message">Loading the crew…</p></div>
+    </section>
+  </main>
+  <noscript><p class="crew-message">The tracker needs JavaScript to draw the map.</p></noscript>
 </body>
 </html>
