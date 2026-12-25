@@ -3,7 +3,7 @@
 
 [![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)]()
 [![Serverless](https://img.shields.io/badge/Serverless-%23FD5750.svg?style=flat&logo=serverless&logoColor=white)]()
-[![GitHub Actions](https://img.shields.io/github/actions/workflow/status/Get-PrivilegedLogic/Cloud-Resume/deploy.yml?style=flat&logo=github-actions&label=CI%2FCD)]()
+[![GitHub Actions](https://img.shields.io/github/actions/workflow/status/Get-PrivilegedLogic/Cloud-Resume/deploy.yaml?style=flat&logo=github-actions&label=CI%2FCD)]()
 [![Website](https://img.shields.io/website?down_color=red&down_message=offline&up_color=green&up_message=online&url=https%3A%2F%2Fcloudcrafted.dev)]()
 [![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)]()
 [![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat&logo=css3&logoColor=white)]()
